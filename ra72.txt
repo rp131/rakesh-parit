@@ -1,0 +1,10 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+       <title>my profile </title>
+</head>
+<body align="centre">
+<h1>rakesh</h1>
+<h2>roll no.72</2>
+</body>
+</html>
